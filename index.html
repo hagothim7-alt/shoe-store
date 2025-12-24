@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shoe Store</title>
+
+<style>
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body{
+  background:#f8f8f8;
+  color:#111;
+}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:white;
+  box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:30px;
+}
+
+nav ul li{
+  cursor:pointer;
+  font-weight:500;
+}
+
+nav span{
+  font-size:22px;
+  cursor:pointer;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:80px 60px;
+}
+
+.hero-text h1{
+  font-size:48px;
+}
+
+.hero-text p{
+  margin:15px 0;
+  color:#555;
+}
+
+.hero-text button{
+  padding:14px 28px;
+  border:none;
+  background:black;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  border-radius:30px;
+}
+
+.hero img{
+  width:420px;
+}
+
+/* PRODUCTS */
+.products{
+  padding:60px;
+}
+
+.products h2{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:32px;
+}
+
+.product-grid{
+  display:flex;
+  gap:30px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.product{
+  background:white;
+  width:260px;
+  padding:20px;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.product:hover{
+  transform:translateY(-10px);
+}
+
+.product img{
+  width:100%;
+}
+
+.product h3{
+  margin:10px 0;
+}
+
+.product p{
+  color:#555;
+}
+
+.product button{
+  margin-top:10px;
+  width:100%;
+  padding:12px;
+  background:#ff3b3b;
+  color:white;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:black;
+  color:white;
+  margin-top:60px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+  .hero img{
+    margin-top:30px;
+    width:300px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>ShoeX</h2>
+  <ul>
+    <li>Men</li>
+    <li>Women</li>
+    <li>Sale</li>
+  </ul>
+  <span>🛒</span>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Step Into Style</h1>
+    <p>Premium shoes for comfort and fashion</p>
+    <button>Shop Now</button>
+  </div>
+  <img src="https://i.imgur.com/QZ6F6Ff.png">
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+  <h2>Featured Shoes</h2>
+
+  <div class="product-grid">
+
+    <div class="product">
+      <img src="https://i.imgur.com/6Xb1kKm.png">
+      <h3>Nike Air Max</h3>
+      <p>Rs 18,999</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://i.imgur.com/6Xb1kKm.png">
+      <h3>Adidas Runner</h3>
+      <p>Rs 15,499</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://i.imgur.com/6Xb1kKm.png">
+      <h3>Puma Flex</h3>
+      <p>Rs 13,999</p>
+      <button>Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 ShoeX Store
+</footer>
+
+</body>
+</html>
